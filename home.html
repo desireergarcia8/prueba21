@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+  	<meta charset="utf-8">
+  	<meta name="viewport" content="initial-scale=1, width=device-width">
+  	<link rel="stylesheet" href="./home.css" />
+  	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" />
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+	<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  	
+  	<div class="home">
+		<section class="pull-to-refresh">
+        <div class="spinner-border" role="status">
+        </div>
+
+</section>
+    		<div class="app-bar">
+      			<div class="app-bar-child"></div>
+    		</div>
+    		<img class="buscar-icon" alt="Buscar" src="buscar.svg">
+    		<img class="logo-icon" alt="Logo" src="logo (1).png">
+    		<img class="hamburguer-icon" alt="Menú" src="hamburguer.svg">
+    		
+    		
+    		<button class="publicar" id="publicarContainer">
+      			<div class="publicar-child"></div>
+      			<div class="publicar-item"></div>
+      			<div class="rectangle-parent">
+        				<div class="group-child"></div>
+        				<i class="qu-est-pasando">¿Qué está pasando?</i>
+      			</div>
+      			<img class="mas-icon" alt="" src="mas.svg">
+      			<img class="send-icon" alt="" src="send.svg">
+    		</button>
+    		
+    		<div class="post-1">
+      			<div class="post-1-child"></div>
+      			<img class="postimg-icon" alt="Post Imagen" src="postimg.png">
+      			<img class="imgperfil-icon" alt="Perfil" src="imgperfil.svg">
+      			<div class="sofia-bautista">Sofia Bautista</div>
+      			
+				<div class="like" onclick="toggleLike()">
+    				<i class="fa-regular fa-heart like-icon" id="heartIcon"></i>
+    					<div class="div">10</div>
+				</div>
+
+      			<div class="comment">
+        				<img class="like-icon" alt="Comentario" src="comment.svg">
+        				<div class="div2">5</div>
+      			</div>
+
+				<div class="save" onclick="toggleSave()">
+    				<i class="fa-regular fa-bookmark save-icon" id="saveIcon"></i>
+				</div>
+
+    		</div>
+    		
+    		<div class="post-2">
+      			<div class="post-1-child"></div>
+      			<img class="imgperfil-icon" alt="Perfil" src="imgperfil2.svg">
+      			<div class="camila-ewens">Camila Ewens</div>
+      			
+      			<div class="postquote">
+        				<div class="postquote-child"></div>
+        				<img class="q2-icon" alt="" src="q2.svg">
+        				<img class="q1-icon" alt="" src="q1.svg">
+        				<div class="cap-2">cap. 2</div>
+        				<i class="better-than-the">Better Than The Movies</i>
+        				<div class="postquote-item"></div>
+        				<div class="postquote-inner"></div>
+        				<div class="rectangle-div"></div>
+      			</div>
+    		</div>
+    		
+    		<div class="filtro-genero">
+      			<div class="filtro-genero-child"></div>
+      			<div class="todos">Todos</div>
+      			<img class="down-icon" alt="" src="down.svg">
+    		</div>
+    		<div class="filtro-genero2">
+      			<div class="filtro-genero2-child"></div>
+      			<div class="todos">Género</div>
+      			<img class="down-icon2" alt="" src="down.svg">
+    		</div>
+    		
+    		<img class="dark-mode-icon" alt="Modo Oscuro" src="dark mode.svg">
+    		
+    		<div class="nav-bar">
+      			<button class="nav-btn" id="navHomeBtn" aria-label="Inicio">
+                    <img class="home-icon" alt="Home" src="home.svg">
+                </button> 
+      			<button class="nav-btn" id="navSearchBtn" aria-label="Buscar">
+                    <img class="home-icon" alt="Search" src="search.svg">
+                </button>
+      			<button class="nav-btn" id="navNotificationsBtn" aria-label="Notificaciones">
+                    <img class="home-icon" alt="Notifications" src="notifications.svg">
+                </button>
+      			<button class="nav-btn" id="navSmsBtn" aria-label="Mensajes" onclick="chats()">
+                    <img class="home-icon" alt="SMS" src="sms.svg">
+                </button>
+    		</div>
+  	</div>
+
+<script>
+
+	const pullToRefresh = document.querySelector('.pull-to-refresh');
+	let touchstartY = 0;
+	document.addEventListener('touchstart', e => {
+	touchstartY = e.touches[0].clientY;
+	});
+	document.addEventListener('touchmove', e => {
+	const touchY = e.touches[0].clientY;
+	const touchDiff = touchY - touchstartY;
+	if (touchDiff > 0 && window.scrollY === 0) {
+		pullToRefresh.classList.add('seen');
+		e.preventDefault();
+	}
+	});
+	document.addEventListener('touchend', e => {
+	if (pullToRefresh.classList.contains('seen')) {
+		pullToRefresh.classList.remove('seen');
+		location.reload();
+	}
+	});
+
+</script>
+  	
+  	<script>
+    		var publicarContainer = document.getElementById("publicarContainer");
+    		if(publicarContainer) {
+      			publicarContainer.addEventListener("click", function (e) {
+      			});
+    		}
+  	</script>
+
+	<script>
+		function chats(){
+			document.location = "chatgrupales.html"
+		}
+	</script>
+
+<script>
+	function toggleLike() {
+		let heart = document.getElementById("heartIcon");
+
+		if (heart.classList.contains("fa-regular")) {
+			heart.classList.remove("fa-regular");
+			heart.classList.add("fa-solid");
+		} else {
+			heart.classList.remove("fa-solid");
+			heart.classList.add("fa-regular");
+		}
+	}
+</script>
+
+<script>
+	function toggleSave() {
+		let save = document.getElementById("saveIcon");
+
+		if (save.classList.contains("fa-regular")) {
+			save.classList.remove("fa-regular");
+			save.classList.add("fa-solid");
+		} else {
+			save.classList.remove("fa-solid");
+			save.classList.add("fa-regular");
+		}
+	}
+</script>
+	
+</body>
+</html>

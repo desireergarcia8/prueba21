@@ -1,0 +1,374 @@
+/* ============================================================
+   VARIABLES GLOBALES 
+   ============================================================ */
+:root {
+    /* Colores */
+    --color-primary: #75162d;
+    --color-primary-dark: #4a0e1d;
+    --color-background: #faf6ee;
+    --color-text-light: #faf6ee;
+
+    /* Tipografía */
+    --font-family: Inter, sans-serif;
+    --font-size-base: 18px;
+    --font-size-sm: 14px;
+    --font-size-xs: 10px;
+    --font-size-lg: 30px;
+
+    /* Layout Fijo */
+    --app-width: 412px;
+    --app-height: 917px;
+}
+
+/* ============================================================
+   RESET Y CENTRADO DE LA PANTALLA PRINCIPAL
+   ============================================================ */
+body {
+    margin: 0;
+    line-height: normal;
+}
+
+.chat-grupales {
+    width: var(--app-width);
+    height: var(--app-height);
+    position: relative;
+    background-color: var(--color-background);
+    text-align: left;
+    font-size: var(--font-size-sm);
+    color: var(--color-primary-dark);
+    font-family: var(--font-family);
+    margin: 0 auto;         
+    overflow: hidden;       
+}
+
+/* ============================================================
+   ELEMENTOS 
+   ============================================================ */
+.chat-grupales-child {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    background-color: #faf6ee;
+    width: 412px;
+    height: 121px;
+}
+.barra2-icon {
+    position: absolute;
+    top: 865px;
+    left: 0px;
+    width: 412px;
+    height: 52px;
+    object-fit: cover;
+}
+.barra1-icon {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 412px;
+    height: 52px;
+    object-fit: cover;
+}
+.mensajes {
+    position: absolute;
+    top: 65px;
+    left: calc(50% - 57px);
+    font-size: 24px;
+}
+.chat-grupales-item {
+    position: absolute;
+    top: 152px;
+    left: calc(50% - 183px);
+    border-radius: 100px;
+    border: 1px solid #8a7f7a;
+    box-sizing: border-box;
+    width: 366px;
+    height: 41px;
+}
+.chat-grupales-inner {
+    position: absolute;
+    top: 152px;
+    left: calc(50% - 183px);
+    border-radius: 100px;
+    background-color: #4a0e1d;
+    width: 193px;
+    height: 41px;
+}
+.personas3-icon {
+    position: absolute;
+    top: 161px;
+    left: 62px;
+    width: 24px;
+    height: 24px;
+}
+.grupos {
+    position: absolute;
+    top: 164px;
+    left: 98px;
+    color: #faf6ee;
+}
+.mensajes2 {
+    position: absolute;
+    top: 164px;
+    left: 278px;
+}
+
+/* ============================================================
+   TARJETAS OPTIMIZADAS COMO BOTONES INTERACTIVOS
+   ============================================================ */
+.card1, .card2 {
+    position: absolute;
+    left: calc(50% - 182px);
+    width: 365px;
+    height: 159px;
+    font-size: 10px;
+    color: #000;
+    font-family: var(--font-family);
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    outline: none;
+    filter: drop-shadow(0px 4px 8.4px rgba(0, 0, 0, 0.25));
+    transition: transform 0.15s ease;
+}
+
+.card1 {
+    top: calc(50% - 219.5px);
+}
+
+.card2 {
+    top: calc(50% - 21.5px);
+}
+
+
+.card1:active, .card2:active {
+    transform: scale(0.99);
+}
+
+.card {
+    position: absolute;
+    top: calc(50% - 79.5px);
+    left: calc(50% - 182.5px);
+    width: 365px;
+    height: 159px;
+}
+.card-child {
+    position: absolute;
+    top: calc(50% - 79.5px);
+    left: calc(50% - 182.5px);
+    border-radius: 22px;
+    background-color: #fff;
+    width: 365px;
+    height: 159px;
+}
+.thedeal-icon {
+    position: absolute;
+    top: calc(50% - 66.5px);
+    left: calc(50% - 162.5px);
+    width: 91px;
+    height: 129.2px;
+    object-fit: cover;
+}
+.barprocess {
+    position: absolute;
+    top: calc(50% + 2.5px);
+    left: calc(50% - 56.5px);
+    width: 204px;
+    height: 6.4px;
+}
+.barprocess-child {
+    position: absolute;
+    top: calc(50% - 3.2px);
+    left: calc(50% - 102px);
+    border-radius: 3px;
+    background-color: #4a0e1d;
+    width: 204px;
+    height: 6.4px;
+}
+.frame {
+    position: absolute;
+    top: 1.85px;
+    left: 13.14px;
+    border-radius: 3px;
+    width: 15px;
+    height: 2.6px;
+    overflow: hidden;
+}
+.rectangle-parent {
+    position: absolute;
+    top: calc(50% - 3.2px);
+    left: calc(50% - 102px);
+    width: 41px;
+    height: 6.4px;
+}
+.group-child {
+    position: absolute;
+    top: calc(50% - 3.2px);
+    left: calc(50% - 20.5px);
+    border-radius: 3px;
+    background-color: #af2848;
+    width: 41px;
+    height: 6.4px;
+}
+.frame2 {
+    position: absolute;
+    top: 1.85px;
+    left: 2.64px;
+    border-radius: 3px;
+    width: 3px;
+    height: 2.6px;
+    overflow: hidden;
+}
+.leyendo {
+    position: absolute;
+    top: calc(50% + 21.5px);
+    left: calc(50% - 56.5px);
+    width: 116px;
+    height: 19.7px;
+}
+.leyendo-child {
+    position: absolute;
+    top: calc(50% - 9.85px);
+    left: calc(50% - 58px);
+    border-radius: 14px;
+    background-color: rgba(224, 115, 141, 0.72);
+    border: 1px solid #4a0e1d;
+    box-sizing: border-box;
+    width: 116px;
+    height: 19.7px;
+}
+.frame3 {
+    position: absolute;
+    top: 5.66px;
+    left: 7.47px;
+    border-radius: 3px;
+    width: 8.5px;
+    height: 8px;
+    overflow: hidden;
+}
+.leyendo2 {
+    position: absolute;
+    top: 4px;
+    left: 37px;
+}
+.personas2-icon {
+    position: absolute;
+    top: 2px;
+    left: 10px;
+    width: 15px;
+    height: 15px;
+}
+.the-deal {
+    position: absolute;
+    top: 35px;
+    left: 129px;
+    font-size: 16px;
+    display: inline-block;
+    color: #75162d;
+    width: 121px;
+    height: 19px;
+}
+.elle-kennedy {
+    position: absolute;
+    top: 58px;
+    left: 128px;
+    font-size: 13px;
+}
+.themistake {
+    position: absolute;
+    top: calc(50% - 59.5px);
+    left: calc(50% - 162.5px);
+    width: 91px;
+    height: 122.2px;
+}
+.themistake-icon {
+    position: absolute;
+    top: calc(50% - 61.1px);
+    left: calc(50% - 45.5px);
+    border-radius: 5px;
+    width: 91px;
+    height: 122.2px;
+    object-fit: cover;
+}
+
+.puntos-icon {
+    position: absolute;
+    top: 260px;
+    left: 346px;
+    width: 24px;
+    height: 24px;
+    pointer-events: none; 
+}
+.puntos-icon2 {
+    position: absolute;
+    top: 457px;
+    left: 346px;
+    width: 24px;
+    height: 24px;
+    pointer-events: none; 
+}
+.buscar-icon {
+    position: absolute;
+    top: 60px;
+    left: 346px;
+    width: 33px;
+    height: 33px;
+}
+.hamburguer-icon {
+    position: absolute;
+    top: 55px;
+    left: 24px;
+    width: 44px;
+    height: 44px;
+}
+.sms2-icon {
+    position: absolute;
+    top: 161px;
+    left: 245px;
+    width: 24px;
+    height: 24px;
+}
+
+/* ============================================================
+   BARRA DE NAVEGACIÓN 
+   ============================================================ */
+.nav-bar {
+    position: absolute;
+    top: 803px;
+    left: 0px;
+    background-color: var(--color-primary-dark);
+    width: var(--app-width);
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 35px;
+    box-sizing: border-box;
+    z-index: 5;
+}
+
+.nav-btn {
+    background: none;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    outline: none;
+    opacity: 1; 
+    transition: transform 0.15s ease;
+}
+
+.nav-btn:active {
+    transform: scale(0.88); 
+}
+
+.home-icon {
+    height: 30px;
+    width: 30px;
+    position: relative;
+    display: block;
+}
